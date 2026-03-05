@@ -9,6 +9,8 @@
 | | * Si el evento no existe se debe mostrar un mensaje de error | 
 | Autor | Esteban Diaz|
 
+
+
 | Identificador| HU001 | 
 |-------------------------|---------------|
 | Nombre | Visualizar lista de eventos | 
