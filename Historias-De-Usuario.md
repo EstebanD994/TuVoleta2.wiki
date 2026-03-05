@@ -22,7 +22,7 @@
 | | * La lista debe actualizarse automáticamente cuando se agreguen nuevos eventos | 
 | Autor | Rubén Acosta|
 
-| Identificador| HU002 | 
+| Identificador| HU003 | 
 |-------------------------|---------------|
 | Nombre | Visualizar lista de eventos | 
 | Descripción|  Como usuario quiero visualizar una lista de eventos disponibles para conocer los conciertos y espectáculos a los que puedo asistir.|  | 
