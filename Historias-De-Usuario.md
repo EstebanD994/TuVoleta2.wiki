@@ -8,3 +8,14 @@
 | | * El usuario debe poder seleccionar una zona para comprar o reservar | 
 | | * Si el evento no existe se debe mostrar un mensaje de error | 
 | Autor | Esteban Diaz|
+
+| Identificador| HU001 | 
+|-------------------------|---------------|
+| Nombre | Visualizar lista de eventos | 
+| Descripción|  Como usuario quiero visualizar una lista de eventos disponibles para conocer los conciertos y espectáculos a los que puedo asistir.|  | 
+| | * La lista debe mostrar título, lugar, fecha y precio base del evento|  
+| | * Los eventos deben mostrarse ordenados por fecha | 
+| | * Si no existen eventos disponibles se debe mostrar un mensaje informativo | 
+| | * El usuario debe poder acceder al detalle de cada evento | 
+| | * La lista debe actualizarse automáticamente cuando se agreguen nuevos eventos | 
+| Autor | Rubén Acosta|
