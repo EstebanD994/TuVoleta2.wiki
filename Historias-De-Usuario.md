@@ -11,7 +11,7 @@
 
 
 
-| Identificador| HU001 | 
+| Identificador| HU002 | 
 |-------------------------|---------------|
 | Nombre | Visualizar lista de eventos | 
 | Descripción|  Como usuario quiero visualizar una lista de eventos disponibles para conocer los conciertos y espectáculos a los que puedo asistir.|  | 
