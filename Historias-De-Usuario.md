@@ -1,4 +1,4 @@
-| Identificador| HU002 | 
+| Identificador| HU001 | 
 |-------------------------|---------------|
 | Nombre | Ver detalle de evento | 
 | Descripción|  Como usuario quiero visualizar el detalle de un evento para conocer su información completa antes de comprar entradas.|  | 
