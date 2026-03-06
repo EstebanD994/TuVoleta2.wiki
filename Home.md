@@ -1,7 +1,4 @@
-| |  | 
-|-------------------------|---------------|
-| Nombre | Esteban Diaz Benitez|  |
-| Nombre| Ruben Dario Acosta|  
-| Rol de Esteban | Desarrollador|
-| Rol de Ruben | Desarrollador |
-
+| Integrantes | Correo | Rol |
+|-------------|--------|-----|
+| Esteban Diaz | esteban-diazb@unilibre.edu.co | Admin |
+| Ruben Acostya |  | Admin |
