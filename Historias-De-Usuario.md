@@ -1,35 +1,17 @@
-| Identificador| HU001 | 
-|-------------------------|---------------|
-| Nombre | Ver detalle de evento | 
-| Descripción|  Como usuario quiero visualizar el detalle de un evento para conocer su información completa antes de comprar entradas.|  | 
-| | * El detalle debe mostrar título, lugar, fecha y costo|  
-| | * Se deben mostrar las 3 zonas disponibles del evento | 
-| | * Cada zona debe mostrar su precio y disponibilidad | 
-| | * El usuario debe poder seleccionar una zona para comprar o reservar | 
-| | * Si el evento no existe se debe mostrar un mensaje de error | 
-| Autor | Esteban Diaz|
-
-
-
-| Identificador| HU002 | 
-|-------------------------|---------------|
-| Nombre | Visualizar lista de eventos | 
-| Descripción|  Como usuario quiero visualizar una lista de eventos disponibles para conocer los conciertos y espectáculos a los que puedo asistir.|  | 
-| | * La lista debe mostrar título, lugar, fecha y precio base del evento|  
-| | * Los eventos deben mostrarse ordenados por fecha | 
-| | * Si no existen eventos disponibles se debe mostrar un mensaje informativo | 
-| | * El usuario debe poder acceder al detalle de cada evento | 
-| | * La lista debe actualizarse automáticamente cuando se agreguen nuevos eventos | 
-| Autor | Rubén Acosta|
-
-
-| Identificador| HU003 | 
-|-------------------------|---------------|
-| Nombre | Seleccionar zona del evento | 
-| Descripción|  Como usuario quiero seleccionar una zona específica del evento para elegir el tipo de asiento y su precio.|  | 
-| | * El sistema debe mostrar 3 zonas disponibles|  
-| | * Cada zona debe mostrar precio y número de asientos disponibles | 
-| | * El usuario debe seleccionar solo una zona por compra | 
-| | * Si la zona no tiene asientos disponibles no debe poder seleccionarse | 
-| | * El sistema debe actualizar la disponibilidad en tiempo real | 
-| Autor | Esteban Diaz|
+| Código | Nombre | PU | Prioridad | Responsable |
+|------|------|----|-----------|-------------|
+| HU001 | Visualizar lista de eventos | m | Alta | @EstebanDiaz |
+| HU002 | Ver detalle de evento | s | Alta | @EstebanDiaz |
+| HU003 | Seleccionar zona del evento | s | Alta | @EstebanDiaz |
+| HU004 | Seleccionar número de entradas | s | Alta | @EstebanDiaz |
+| HU005 | Reservar entradas | m | Alta | @EstebanDiaz |
+| HU006 | Liberación automática de reservas | m | Media | @EstebanDiaz |
+| HU007 | Comprar entradas | m | Alta | @EstebanDiaz |
+| HU008 | Comprar entradas para múltiples eventos | l | Media | @EstebanDiaz |
+| HU009 | Ver historial de compras | s | Media | @EstebanDiaz |
+| HU010 | Buscar eventos | s | Media | @EstebanDiaz |
+| HU011 | Filtrar eventos por fecha | s | Baja | @EstebanDiaz |
+| HU012 | Ver disponibilidad de asientos por zona | s | Media | @EstebanDiaz |
+| HU013 | Cancelar una reserva de entradas | s | Media | @EstebanDiaz |
+| HU014 | Recordatorio de reserva próxima a vencer | m | Baja | @EstebanDiaz |
+| HU015 | Ver resumen antes de pagar | s | Alta | @EstebanDiaz |
