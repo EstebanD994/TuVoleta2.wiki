@@ -18,12 +18,10 @@
 
 
 ---
-
-## HU001
-
 | Campo | Descripción |
 |------|-------------|
 | Identificador | HU001 |
 | Nombre | Visualizar lista de eventos |
 | Descripción | Como usuario quiero visualizar una lista de eventos disponibles para conocer los conciertos y espectáculos a los que puedo asistir. |
-| Criterios de aceptación | 1. Mostrar título, lugar, fecha y precio base del evento.<br>2. Los eventos deben ordenarse por fecha.<br>3. Si no existen eventos mostrar mensaje informativo.<br>4. Permitir acceder al detalle del evento.<br>5. La lista debe actualizarse automáticamente cuando se agreguen nuevos eventos. |
+| Criterios de aceptación | 1. Mostrar título, lugar, fecha y precio base.<br>2. Ordenar eventos por fecha.<br>3. Mostrar mensaje si no hay eventos.<br>4. Permitir acceder al detalle del evento.<br>5. Actualizar lista automáticamente al agregar eventos. |
+| Autor | @EstebanDiaz |
