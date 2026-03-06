@@ -15,3 +15,19 @@
 | [HU013](#hu013) | Cancelar una reserva de entradas | Media | @EstebanDiaz |
 | [HU014](#hu014) | Recordatorio de reserva próxima a vencer | Baja | @RubenAcosta |
 | [HU015](#hu015) | Ver resumen antes de pagar | Alta | @EstebanDiaz |
+
+
+## HU001
+### Visualizar lista de eventos
+
+**Descripción**
+
+Como usuario quiero visualizar una lista de eventos disponibles para conocer los conciertos y espectáculos a los que puedo asistir.
+
+**Criterios de aceptación**
+
+- La lista debe mostrar título, lugar, fecha y precio base del evento  
+- Los eventos deben mostrarse ordenados por fecha  
+- Si no existen eventos disponibles se debe mostrar un mensaje informativo  
+- El usuario debe poder acceder al detalle de cada evento  
+- La lista debe actualizarse automáticamente cuando se agreguen nuevos eventos
