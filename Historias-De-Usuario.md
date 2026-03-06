@@ -1,4 +1,4 @@
-| Código | Nombre | Prioridad | Responsable |
+# # ## ## ### ### ## ## # # | Código | Nombre | Prioridad | Responsable |
 |------|------|-----------|-------------|
 | [HU001](#hu001) | Visualizar lista de eventos | Alta | @EstebanDiaz |
 | [HU002](#hu002) | Ver detalle de evento | Alta | @RubenAcosta |
