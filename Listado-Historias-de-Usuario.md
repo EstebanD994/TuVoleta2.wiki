@@ -1,1 +1,0 @@
-Como usuario quiero que las entradas reservadas que no hayan sido pagadas dentro del tiempo límite se liberen automáticamente para que vuelvan a estar disponibles para otros usuarios.
