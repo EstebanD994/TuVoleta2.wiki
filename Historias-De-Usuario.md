@@ -62,7 +62,7 @@
 |------|-------------|
 | Identificador | HU006 |
 | Nombre | Liberación automática de reservas |
-| Descripción | Como sistema quiero liberar automáticamente las entradas reservadas que no hayan sido pagadas dentro del tiempo límite. |
+| Descripción | Como usuario quiero que las entradas reservadas que no hayan sido pagadas dentro del tiempo límite se liberen automáticamente para que vuelvan a estar disponibles para otros usuarios. |
 | Criterios de aceptación | 1. Expirar reservas después de 24 horas.<br>2. Volver a poner entradas disponibles.<br>3. Actualizar disponibilidad del evento.<br>4. Notificar expiración.<br>5. Ejecutarse automáticamente. |
 | Autor | @RubenAcosta |
 
